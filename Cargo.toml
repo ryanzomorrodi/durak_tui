@@ -1,0 +1,11 @@
+[package]
+name = "durak_tui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ratatui = "0.30.0"
+crossterm = "0.29.0"
+tui-big-text = "0.8.2"
+rand = "0.10.0"
+
